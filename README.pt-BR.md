@@ -13,7 +13,7 @@
 
 <div align='center'>
 
-[↗ Portfólio](https://thiagond.vercel.app) · [↗ LinkedIn](https://linkedin.com/in/thiagond) · [↗ E-mail](mailto:thiagond360@gmail.com)
+[↗ Portfólio](https://thiagond.vercel.app) · [↗ LinkedIn](https://www.linkedin.com/in/thiagond/?locale=pt-BR) · [↗ E-mail](mailto:thiagond360@gmail.com)
 
 </div>
 
